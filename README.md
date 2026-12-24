@@ -23,7 +23,7 @@ TypeScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; React &n
 
 <a href="https://discord.gg/solvra"><img src="https://img.shields.io/badge/Discord-1F6FEB?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" /></a>
 &nbsp;
-<a href="https://x.com/Alxve99"><img src="https://img.shields.io/badge/X-1F6FEB?style=for-the-badge&logo=x&logoColor=white&labelColor=0D1117" alt="X" /></a>
+<a href="https://x.com/TryAlxve"><img src="https://img.shields.io/badge/X-1F6FEB?style=for-the-badge&logo=x&logoColor=white&labelColor=0D1117" alt="X" /></a>
 &nbsp;
 <a href="https://solvra.gg"><img src="https://img.shields.io/badge/solvra.gg-1F6FEB?style=for-the-badge&logo=vercel&logoColor=58A6FF&labelColor=0D1117" alt="Website" /></a>
 
