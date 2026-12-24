@@ -12,7 +12,7 @@
 
 The Discord bot, the website, and the automation behind the community.
 
-Self-taught, shipping in public. Most of the work is private, so the graph tells half the story.
+Self-taught. Most of the work is private, so the graph tells half the story.
 
 TypeScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Python &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Docker
 
