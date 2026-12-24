@@ -32,10 +32,10 @@ TypeScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; React &n
 
 <!-- ===================== STATS ===================== -->
 
-<img width="100%" src="https://raw.githubusercontent.com/TryAlxve/TryAlxve/main/profile-3d-contrib/profile-customize.svg?v=3" alt="3D contribution calendar" />
+<img width="100%" src="https://raw.githubusercontent.com/TryAlxve/TryAlxve/main/profile-3d-contrib/profile-customize.svg?v=4" alt="3D contribution calendar" />
 
 <img height="170" src="https://streak-stats.demolab.com/?user=TryAlxve&hide_total_contributions=true&hide_border=true&background=0D1117&border=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&dates=8b949e&stroke=58A6FF&sideNums=c9d1d9&currStreakNum=c9d1d9&dayLabels=c9d1d9&excludeDaysLabel=8b949e&starting_year=2026&v=3" alt="Streaks" />
 
-<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/TryAlxve/TryAlxve/output/github-contribution-grid-snake-dark.svg?v=3" />
+<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/TryAlxve/TryAlxve/output/github-contribution-grid-snake-dark.svg?v=4" />
 
 </div>
